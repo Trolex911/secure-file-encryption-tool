@@ -1,0 +1,4 @@
+secret.key
+*.enc
+*.hash
+__pycache__/
